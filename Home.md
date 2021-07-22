@@ -5,5 +5,5 @@ INVENT provides a one-stop-shop to explore, discover, connect and contribute to 
 
 ## Table of contents
 
-- [Requirements](https://github.com/pulilab/who-akwt/wiki/Requirements).
-- [Backend setup](https://github.com/pulilab/who-akwt/wiki/Backend-setup).
+- [Requirements](https://github.com/pulilab/TIIP/wiki/Requirements).
+- [Frontend setup](https://github.com/pulilab/TIIP/wiki/Frontend-setup).
