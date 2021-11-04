@@ -4,7 +4,7 @@ Change HOST in `/frontend/.env` from `HOST=localhost` to `HOST=0.0.0.0`
 
 Make sure no docker is running, then build with local config
 ```
-docker-compose -f docker-compose.yml -f docker-compose.local.yml down
+docker-compose -f docker-compose.yml -f docker-compose.local.yml build
 ```
 then run
 ```
