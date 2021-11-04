@@ -13,4 +13,4 @@ docker-compose -f docker-compose.yml -f docker-compose.local.yml up
 
 You can open the application in http://localhost
 
-When finished debugging, don't forget to change the HOST in `/frontend/.env` to `HOST=localhost`!
+After finished debugging, don't forget to change the HOST in `/frontend/.env` to `HOST=localhost`!
