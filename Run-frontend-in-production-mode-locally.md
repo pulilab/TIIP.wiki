@@ -3,10 +3,12 @@ To run the frontend project locally. You should follow these steps:
 Change HOST in `/frontend/.env` from `HOST=localhost` to `HOST=0.0.0.0`
 
 Make sure no docker is running, then build with local config
-
-`docker-compose -f docker-compose.yml -f docker-compose.local.yml down`
-
+```
+docker-compose -f docker-compose.yml -f docker-compose.local.yml down
+```
 then run
-`docker-compose -f docker-compose.yml -f docker-compose.local.yml up`
+```
+docker-compose -f docker-compose.yml -f docker-compose.local.yml up
+```
 
 When finished debugging, don't forget to change the HOST in `/frontend/.env` to `HOST=localhost`!
