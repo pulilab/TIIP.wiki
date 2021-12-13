@@ -10,3 +10,4 @@ INVENT provides a one-stop-shop to explore, discover, connect and contribute to 
 
 - [Requirements](https://github.com/pulilab/TIIP/wiki/Requirements).
 - [Frontend setup](https://github.com/pulilab/TIIP/wiki/Frontend-setup).
+- [Design](https://github.com/pulilab/TIIP/wiki/Design).
