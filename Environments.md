@@ -39,7 +39,25 @@ CSRF_TRUSTED_ORIGINS = ['dev.invent.pulilab.com']
 
 ```
 
+### `django/.env`
 
+```
+SECRET_KEY=6R^&RTGYUHJDBKSAGFTfjhbsjhadfkgftrrYTFVGHM
+DEBUG=False
+PROJECT_NAME='UNICEF T4D & Innovation Inventory Portal'
+DEFAULT_FROM_EMAIL='UNICEF T4D & Innovation Inventory Portal <noreply@invent.unicef.org>'
+REDIS_URL=redis
+AZURE_CLIENT_ID=
+AZURE_SECRET=
+AZURE_TENANT=
+AZURE_CALLBACK_URL=
+SENTRY_DSN=
+EMAIL_SENDING_PRODUCTION=False
+MIGRATE_PHASES=False
+OSM_MAP_CLI_KEY='a9ea45b5-ab37-4323-8263-767aa5896113'
+SIMPLE_FEEDBACK_SEND_TO='invent@unicef.org'
+DEPLOY_VERSION=
+```
 
 ## QA SERVER
 
