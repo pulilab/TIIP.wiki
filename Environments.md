@@ -162,6 +162,40 @@ ENVIRONMENT_COLOR = "orange"
 
 ```
 
+### `django/.env`
+
+```
+SECRET_KEY=dfadst67887&*^T&RFUYGJHBKHSAd
+DEBUG=False
+PROJECT_NAME='UNICEF T4D & Innovation Inventory Portal'
+DEFAULT_FROM_EMAIL='UNICEF T4D & Innovation Inventory Portal <noreply@invent.unicef.org>'
+REDIS_URL=redis
+AZURE_CLIENT_ID=77b9a76e-130b-4847-8345-82841046150f
+AZURE_SECRET=y8xZcOaZZkP2jYis:[ayoFvcWC.31fu.
+AZURE_TENANT=77410195-14e1-4fb8-904b-ab1892023667
+AZURE_CALLBACK_URL=http://localhost/accounts/azure/login/callback/
+SENTRY_DSN=https://d42f9629dae6433c854e7499d7b2db31@o1060283.ingest.sentry.io/6051354
+EMAIL_SENDING_PRODUCTION=False
+MIGRATE_PHASES=False
+OSM_MAP_CLI_KEY='a9ea45b5-ab37-4323-8263-767aa5896113'
+SIMPLE_FEEDBACK_SEND_TO='invent@unicef.org'
+DEPLOY_VERSION=
+```
+
+### `frontend/.env`
+```
+HOST=0.0.0.0
+PORT=3000
+NODE_ENV=production
+SENTRY_DSN="https://f6daa1508ee84ef28c20e5d9ba13118a@o1060283.ingest.sentry.io/6054319"
+AZURE_CLIENT_ID=77b9a76e-130b-4847-8345-82841046150f
+AZURE_REDIRECT_URI=https://tipp.pulilab.com/accounts/azure/login/callback/
+AZURE_TENANT=77410195-14e1-4fb8-904b-ab1892023667
+MATOMO_URL=https://unisitetracker.unicef.io/
+MATOMO_SITEID=37
+MATOMO_DEBUG=false
+```
+
 ## PRODUCTION
 
 ### `django/tiip/settings_deployed.py`
@@ -254,3 +288,36 @@ ENVIRONMENT_COLOR = "red"
 ```
 
 ### `django/.env`
+
+```
+SECRET_KEY=6R^&RTGYUH@$87^@&!Tfjhbsj!hadfkgftrrYTFVGHM
+DEBUG=False
+PROJECT_NAME='UNICEF T4D & Innovation Inventory Portal'
+DEFAULT_FROM_EMAIL='UNICEF T4D & Innovation Inventory Portal <noreply@invent.unicef.org>'
+REDIS_URL=redis
+AZURE_CLIENT_ID=77b9a76e-130b-4847-8345-82841046150f
+AZURE_SECRET=y8xZcOaZZkP2jYis:[ayoFvcWC.31fu.
+AZURE_TENANT=77410195-14e1-4fb8-904b-ab1892023667
+AZURE_CALLBACK_URL=https://invent.unicef.org/accounts/azure/login/callback/
+SENTRY_DSN=https://d016e11238a940f99624fae19b3738ec@o1060283.ingest.sentry.io/6056127
+EMAIL_SENDING_PRODUCTION=True
+MIGRATE_PHASES=False
+OSM_MAP_CLI_KEY='a9ea45b5-ab37-4323-8263-767aa5896113'
+SIMPLE_FEEDBACK_SEND_TO='invent@unicef.org'
+DEPLOY_VERSION=
+```
+
+### `frontend/.env`
+
+```
+HOST=0.0.0.0
+PORT=3000
+NODE_ENV="production"
+SENTRY_DSN="https://80f0c6c0f0524966b7d8f0888b8b1ddd@o1060283.ingest.sentry.io/6056128"
+AZURE_CLIENT_ID="77b9a76e-130b-4847-8345-82841046150f"
+AZURE_REDIRECT_URI="https://invent.unicef.org/accounts/azure/login/callback/"
+AZURE_TENANT="77410195-14e1-4fb8-904b-ab1892023667"
+MATOMO_URL="https://unisitetracker.unicef.io/"
+MATOMO_SITEID=36
+MATOMO_DEBUG=false
+```
