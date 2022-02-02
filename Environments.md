@@ -8,8 +8,27 @@ Describe environments and environments specific configuration.
 ```
 DEBUG = False
 
-ALLOWED_HOSTS = ['uni-tiip-dev', '40.113.114.39', 'tiip.unitst.org', 'invent.unicef.org',
-                 'nginx:9010', 'nginx', 'qa.invent.pulilab.com', 'dev.invent.pulilab.com']
+ALLOWED_HOSTS = ['nginx:9010', 'nginx', 'dev.invent.pulilab.com']
+
+REST_FRAMEWORK = {
+    'DEFAULT_AUTHENTICATION_CLASSES': (
+        'rest_framework_jwt.authentication.JSONWebTokenAuthentication',
+    ),
+    'DEFAULT_RENDERER_CLASSES': (
+        'rest_framework.renderers.JSONRenderer',
+    )
+}
+
+CACHES = {
+    "default": {
+        "BACKEND": "django_redis.cache.RedisCache",
+        "LOCATION": "redis://{}:6379/1".format(REDIS_URL),
+        "OPTIONS": {
+            "CLIENT_CLASS": "django_redis.client.DefaultClient",
+        }
+    }
+}
+
 ```
 
 
