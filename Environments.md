@@ -59,6 +59,14 @@ SIMPLE_FEEDBACK_SEND_TO='invent@unicef.org'
 DEPLOY_VERSION=
 ```
 
+### `frontend/.env`
+
+```
+HOST=0.0.0.0
+PORT=3000
+NODE_ENV=production
+```
+
 ## QA SERVER
 
 ### `django/tiip/settings_deployed.py`
