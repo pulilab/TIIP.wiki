@@ -6,9 +6,15 @@ Describe environments and environments specific configuration.
 
 
 ```
+# DEV SETTINGS
+from environs import Env
+
+env = Env()
+env.read_env()
+
 DEBUG = False
 
-ALLOWED_HOSTS = ['nginx:9010', 'nginx', 'dev.invent.pulilab.com']
+ALLOWED_HOSTS = ['nginx:9010', 'nginx', 'qa.invent.pulilab.com', 'dev.invent.pulilab.com']
 
 REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': (
@@ -18,7 +24,7 @@ REST_FRAMEWORK = {
         'rest_framework.renderers.JSONRenderer',
     )
 }
-
+REDIS_URL = env.str('REDIS_URL', default='redis')
 CACHES = {
     "default": {
         "BACKEND": "django_redis.cache.RedisCache",
@@ -28,6 +34,8 @@ CACHES = {
         }
     }
 }
+
+CSRF_TRUSTED_ORIGINS = ['dev.invent.pulilab.com']
 
 ```
 
