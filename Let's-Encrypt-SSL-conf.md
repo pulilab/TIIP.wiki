@@ -1,7 +1,9 @@
 Usage, run on server:
 
-`./chmod +x init-letsencrypt.(dev|qa).sh`
-`./init-letsencrypt.(dev|qa).sh`
+```
+./chmod +x init-letsencrypt.(dev|qa).sh
+./init-letsencrypt.(dev|qa).sh
+```
 
 ## DEV
 
