@@ -1,11 +1,11 @@
 Usage, run on server:
 
-`./chmod +x init-letsencrypt.sh`
-`./init-letsencrypt.sh`
+`./chmod +x init-letsencrypt.(dev|qa).sh`
+`./init-letsencrypt.(dev|qa).sh`
 
 ## DEV
 
-### `init-letsencrypt.sh`
+### `init-letsencrypt.dev.sh`
 
 ```
 #!/bin/bash
@@ -93,7 +93,7 @@ docker-compose -f docker-compose.yml -f docker-compose.dev.yml exec nginx nginx 
 
 ## QA
 
-### `init-letsencrypt.sh`
+### `init-letsencrypt.qa.sh`
 
 ```
 #!/bin/bash
