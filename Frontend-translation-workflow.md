@@ -9,7 +9,7 @@ sudo apt install npm
 sudo apt install gettext
 sudo npm install --global yarn
 
-# Frontend translatable text extraction
+# Extract translatable texts
 Make sure you installed all the packages by running `yarn` in the **frontend** folder.
 
 Run `yarn translations:extract`
