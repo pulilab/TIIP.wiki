@@ -5,9 +5,9 @@ Install WSL2 on Windows 10/11 as described in the [official Microsoft Guide](htt
 Start the WSL2 terminal and do the following: `sudo apt update`
 
 Then go to the working directory of the project, and execute the following commands:
-sudo apt install npm
-sudo apt install gettext
-sudo npm install --global yarn
+`sudo apt install npm`
+`sudo apt install gettext`
+`sudo npm install --global yarn`
 
 # Extract translatable texts
 Make sure you installed all the packages by running `yarn` in the **frontend** folder.
