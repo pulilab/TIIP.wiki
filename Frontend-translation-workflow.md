@@ -19,8 +19,8 @@ Run `yarn translations:extract` _(on Windows, you need to do this in the linux t
 
 In the project's main folder, run `docker-compose exec django python manage.py update_translations master`, this will merge all translatable text and they show up in the translation admin. _(on Windows, you need to do this in the regular terminal, not in the Linux one!)_
 
-## Testing translation
-To test translation in local development environment, after the translation is done in Rosetta (the translations admin UI), the Django needs to be restarting by running `docker-compose restart django` in the project's main folder.
+## Testing translations
+To test translations in local development environment, after the translation is done in Rosetta (the translations admin UI), the Django needs to be restarting by running `docker-compose restart django` in the project's main folder.
 
 ## Remarks
 Although it has been handled with a fix, try to avoid multiline texts.
