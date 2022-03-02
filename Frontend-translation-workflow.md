@@ -10,7 +10,7 @@ Then go to the working directory of the project, and execute the following comma
 
 `sudo apt install gettext`
 
-`sudo npm install --global yarn`
+`sudo npm install yarn --global`
 
 # Extract translatable texts
 Make sure you installed all the packages by running `yarn` in the **frontend** folder.
