@@ -15,7 +15,7 @@ Then go to the working directory of the project, and execute the following comma
 # Extract translatable texts
 Make sure you installed all the packages by running `yarn` in the **frontend** folder.
 
-Run `yarn translations:extract` _(on Windows, you need to do this in the linux terminal!)_
+Run `yarn translation:extract` _(on Windows, you need to do this in the linux terminal!)_
 
 In the project's main folder, run `docker-compose exec django python manage.py update_translations master`, this will merge all translatable text and they show up in the translation admin. _(on Windows, you need to do this in the regular terminal, not in the Linux one!)_
 
